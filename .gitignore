@@ -11,3 +11,4 @@ wheels/
 
 # My
 data/
+.vector_cache
